@@ -1,0 +1,8 @@
+{
+  "name": "Синергия - Производство тубусов",
+  "description": "Производство премиальной упаковки и тубусов на заказ",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
